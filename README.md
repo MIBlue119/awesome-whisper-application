@@ -23,3 +23,4 @@ A repo to record some intersting application based on open AI's  ASR package whi
 - [Lexicap: Lex Fridman Podcast Whisper captions](https://karpathy.ai/lexicap/): [Karpathy](https://twitter.com/karpathy) use whisper to transcribe lexfridman's 322 episodes podcast.
  
 - [Talk to Your Multilingual AI Assistant](https://huggingface.co/spaces/ysharma/Talk_to_Multilingual_AI_WhisperBloomCoqui): A model pipline combines `whisper`(speech-to-text)/ [`bloom`](https://huggingface.co/bigscience/bloom)(text-generation)/ [`coquiTTS`](https://huggingface.co/coqui)(text-to-speech) to get a voice response from your recording speech.
+- [ASR Transcriber](https://github.com/Yang-YTY123/asr-transcriber): a Windows desktop GUI for offline transcription with Qwen3-ASR or faster-whisper; exports txt and SRT and sets up its Python environment on first launch.
